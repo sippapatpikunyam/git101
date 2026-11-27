@@ -2,5 +2,8 @@
 
 int main()
 {
-    printf("g;sajd");
+    printf("hello");
+    int a = 2;
+    a++;
+    printf("%d", a);
 }
